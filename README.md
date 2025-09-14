@@ -2,7 +2,7 @@
 > This project is now archived. Thank you for your contributions to this project. The free rate limit on the hosting provider has been reached and it is not financially sustainable to continue this project.
 > 
 
-[![RepoRater](https://repo-rater.eddiehub.org/api/badge?owner=EddieHubCommunity&name=RepoRater)](https://repo-rater.eddiehub.org/rate?owner=EddieHubCommunity&name=RepoRater)
+[![RepoRater](https://repo-rater.Nakshathra.org/api/badge?owner=Nakshathra&name=RepoRater)](https://repo-rater.Nakshathara.org/rate?owner=nakshathray&name=RepoRater)
 
 # RepoRater
 
@@ -24,11 +24,11 @@ When considering your rating here are a few points you might like to think about
 - [x] README badges
 - [x] Search Repos
 
-Want to see any other features? [Open an issue](https://github.com/EddieHubCommunity/RepoRater/issues) and let us know.
+Want to see any other features? [Open an issue](https://github.com/Nakshathra/RepoRater/issues) and let us know.
 
 ## Screenshots
 
-![repo-rater-laptop](https://github.com/EddieHubCommunity/RepoRater/assets/624760/6795c662-b9d2-45ee-9cbb-cf8a84064aa7)
+![repo-rater-laptop](https://github.com/Nakshathra/RepoRater/assets/624760/6795c662-b9d2-45ee-9cbb-cf8a84064aa7)
 
 ## Technologies used
 
@@ -78,10 +78,10 @@ npm run dev
 
 Add the following markdown to your README to show your RepoRater badge and link to rate your repository.
 
-[![RepoRater](https://repo-rater.eddiehub.org/api/badge?owner=EddieHubCommunity&name=RepoRater)](https://repo-rater.eddiehub.org/rate?owner=EddieHubCommunity&name=RepoRater)
+[![RepoRater](https://repo-rater.nakshathra.org/api/badge?owner=nakshathra&name=RepoRater)](https://repo-rater.nakshathra.org/rate?owner=nakshathra&name=RepoRater)
 
 ```markdown
-[![RepoRater](https://repo-rater.eddiehub.org/api/badge?owner=EddieHubCommunity&name=RepoRater)](https://repo-rater.eddiehub.org/rate?owner=EddieHubCommunity&name=RepoRater)
+[![RepoRater](https://repo-rater.nakshathra.org/api/badge?owner=nakshathra&name=RepoRater)](https://repo-rater.nakshathra.org/rate?owner=nakshathra&name=RepoRater)
 ```
 
 Change the `owner` and `name` parameters to your GitHub org/username and repository name.
@@ -252,3 +252,4 @@ GET https://repo-rater.eddiehub.org/api/stats
 ## Community
 
 Come and chat with the community in the EddieHub Discord http://discord.eddiehub.org
+
